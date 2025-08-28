@@ -1,0 +1,1 @@
+{"uuid":"182fd07e-2934-4234-9723-3de95a1d8494","name":"com.qa.tests.GitRepoTest","children":["bd9bb479-4fd7-4632-8b73-644ee97d21da"],"befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1755566898400,"stop":1755566898738}],"afters":[],"start":1755566898372,"stop":1755566898886}

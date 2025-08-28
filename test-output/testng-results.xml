@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-20T16:59:25 PDT" name="Default suite" finished-at="2025-08-20T17:00:19 PDT" duration-ms="54215">
+    <groups>
+    </groups>
+    <test started-at="2025-08-20T16:59:25 PDT" name="Default test" finished-at="2025-08-20T17:00:19 PDT" duration-ms="54215">
+      <class name="com.qa.tests.GitRepoTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.tests.GitRepoTest@10cf09e8]" started-at="2025-08-20T16:59:25 PDT" name="setUp" finished-at="2025-08-20T16:59:25 PDT" duration-ms="657" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="CreateRepo(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.qa.tests.GitRepoTest@10cf09e8]" started-at="2025-08-20T16:59:25 PDT" name="CreateRepo" data-provider="repodata" finished-at="2025-08-20T16:59:37 PDT" duration-ms="11549" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[repo1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[repodes1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[TRUE]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[FALSE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateRepo -->
+        <test-method signature="PatchRepo()[pri:2, instance:com.qa.tests.GitRepoTest@10cf09e8]" started-at="2025-08-20T16:59:37 PDT" name="PatchRepo" finished-at="2025-08-20T16:59:40 PDT" duration-ms="3402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PatchRepo -->
+        <test-method signature="getGitRepo()[pri:3, instance:com.qa.tests.GitRepoTest@10cf09e8]" started-at="2025-08-20T16:59:40 PDT" name="getGitRepo" finished-at="2025-08-20T16:59:52 PDT" duration-ms="11309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getGitRepo -->
+        <test-method signature="deleteGitRepo()[pri:4, instance:com.qa.tests.GitRepoTest@10cf09e8]" started-at="2025-08-20T16:59:52 PDT" name="deleteGitRepo" finished-at="2025-08-20T17:00:19 PDT" duration-ms="27008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteGitRepo -->
+      </class> <!-- com.qa.tests.GitRepoTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
